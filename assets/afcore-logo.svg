@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 670" role="img" aria-labelledby="title desc">
+<title id="title">AFCORE — Code the Future</title><desc id="desc">Monograma futurista AF azul y plateado, nombre AFCORE y la expresión Code the Future.</desc>
+<defs>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00eaff"/><stop offset=".52" stop-color="#087bff"/><stop offset="1" stop-color="#b8f5ff"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aebdce"/></linearGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+ <g opacity=".35" stroke="#07539a" stroke-width="3"><path d="M0 105H180l70-70h180M1020 0l-75 75h-150M0 510h110l75 75h210M1200 500h-120l-75 75H850"/></g>
+ <path d="M265 370 425 105 585 370M325 275h200" stroke="url(#blue)" stroke-width="48" filter="url(#glow)"/>
+ <path d="M650 370V105h290M650 235h235" stroke="url(#silver)" stroke-width="48" filter="url(#glow)"/>
+ <path d="M210 390C130 330 170 235 305 180M880 100c160 55 155 180 45 255" stroke="url(#blue)" stroke-width="5" opacity=".8"/>
+ <path d="M0 95h120l45-45h130M1200 95h-120l-45 45h-125" stroke="#087bff" stroke-width="4" opacity=".8"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="800" text-anchor="middle">
+ <text x="600" y="515" font-size="118" letter-spacing="12" fill="url(#silver)"><tspan fill="url(#blue)">AF</tspan>CORE</text>
+ <text x="600" y="590" font-size="33" letter-spacing="13" fill="#22baff">&lt;/&gt; CODE <tspan fill="#f3f7ff">THE</tspan> FUTURE <tspan fill="#22baff">/</tspan></text>
+</g>
+<path d="M230 610h170M800 610h170" stroke="#6acbff" stroke-width="3"/>
+</svg>
