@@ -37,7 +37,7 @@
 <script>
 const pages=['inicio','proyectos','innovacion','novedades','quienes-somos','detalle','mi-cuenta'];
 const menu=document.getElementById('menu'),btn=document.getElementById('menuBtn');
-function route(){let key=location.hash.replace(/^#\/?/,'')||'inicio';if(!pages.includes(key))key='inicio';pages.forEach(p=>document.getElementById(p).classList.toggle('active',p===key));menu.classList.remove('open');btn.setAttribute('aria-expanded','false');window.scrollTo(0,0);document.title=(key==='inicio'?'AFCORE':key==='quienes-somos'?'Quiénes somos':key.charAt(0).toUpperCase()+key.slice(1))+' — AFCORE'}
+function route(){let key=location.hash.replace(/^#\/?/,'')||'inicio';if(!pages.includes(key))key='inicio';if(key==='mi-cuenta'&&!currentUser){key='inicio';history.replaceState(null,'','#/inicio');setTimeout(()=>showAuth('login'),0)}pages.forEach(p=>document.getElementById(p).classList.toggle('active',p===key));if(key==='mi-cuenta')renderAccountPage();menu.classList.remove('open');btn.setAttribute('aria-expanded','false');window.scrollTo(0,0);document.title=(key==='inicio'?'AFCORE':key==='quienes-somos'?'Quiénes somos':key==='mi-cuenta'?'Mi cuenta':key.charAt(0).toUpperCase()+key.slice(1))+' — AFCORE'}
 btn.addEventListener('click',()=>{let open=menu.classList.toggle('open');btn.setAttribute('aria-expanded',String(open))});
 const SUPABASE_URL='https://cowtxmqxpwfdjsgzehqq.supabase.co';
 const SUPABASE_PUBLISHABLE_KEY='sb_publishable_mLHdQKFdwwnzYNPRzx38SQ_9MX1ZEQK';
